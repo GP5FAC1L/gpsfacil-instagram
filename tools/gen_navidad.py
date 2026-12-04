@@ -64,7 +64,7 @@ p2 = f'''<div style="position:absolute;inset:0;background:radial-gradient(circle
 <div style="position:absolute;left:600px;top:600px;font-size:90px;white-space:nowrap;transform:rotate(-12deg);z-index:4">🦌🦌🦌🛷</div>
 <div style="position:absolute;left:80px;right:80px;top:770px;z-index:6">
 <div style="font-weight:700;font-size:72px;line-height:1.05;text-shadow:0 6px 30px rgba(0,0,0,.5)">Este año, los renos<br>salen con <span style="color:#3FD6D2">GPS Fácil.</span></div>
-<div style="font-weight:500;font-size:32px;color:#C9D6F0;margin-top:18px;margin-left:290px">Hasta la Luna y volver. 🎄</div></div>
+<div style="font-weight:500;font-size:32px;color:#C9D6F0;margin-top:18px;margin-left:290px">Hasta la Luna. 🎄</div></div>
 <div style="position:absolute;left:340px;bottom:150px;z-index:9;font-weight:700;font-size:32px;line-height:1.4">¿Lo tuyo también se escapa?<br><span style="color:#3FD6D2">www.gpsfacil.com</span> · 261 533-8863</div>
 <div class="mk" style="left:auto;right:60px;bottom:60px"><img src="{A}/logos/logo_blanco.png" style="height:56px"></div>'''
 
