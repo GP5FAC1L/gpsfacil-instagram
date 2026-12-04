@@ -44,17 +44,29 @@ p1 = f'''<svg width="1080" height="1350" style="position:absolute;left:0;top:0">
 <div class="bubble">Papá Noel:<br>“¿Alguien vio<br>a los renos?” 😰</div></div>
 {MKC}<div class="pg" style="color:#0F2A33;font-weight:700">1/2 →</div>'''
 
-p2 = f'''<svg width="1080" height="1350" style="position:absolute;left:0;top:0">{STARS}
+p2 = f'''<div style="position:absolute;inset:0;background:radial-gradient(circle at 70% 35%,#24205A 0%,#0B1530 55%,#050914 100%)"></div>
+<svg width="1080" height="1350" style="position:absolute;left:0;top:0">
+<defs><pattern id="g" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M90 0H0V90" fill="none" stroke="#1EBDBA" stroke-opacity=".13" stroke-width="2"/></pattern></defs>
+<rect width="1080" height="1350" fill="url(#g)"/>{STARS}
+<circle cx="700" cy="420" r="300" fill="none" stroke="#1EBDBA" stroke-opacity=".25" stroke-width="2" stroke-dasharray="6 14"/>
+<path d="M300 1065 C 860 1075, 1060 820, 875 520" fill="none" stroke="#3FD6D2" stroke-width="8" stroke-dasharray="4 24" stroke-linecap="round"/>
 </svg>
-{TEAM.format(x=560,y=500,s=100,c="")}
-<img src="{A}/logos/pin.png" style="position:absolute;left:700px;top:370px;width:150px;z-index:4;filter:drop-shadow(0 0 30px rgba(30,189,186,.9))">
-<div style="position:absolute;left:540px;top:270px;background:#fff;color:#0F2A33;border-radius:22px;padding:14px 26px;font-weight:700;font-size:30px;box-shadow:0 20px 40px rgba(0,0,0,.4);z-index:4">Renos · visto hace instantes</div>
-{HILLS}{houses()}
-<svg width="1080" height="1350" style="position:absolute;left:0;top:0;z-index:5">{SNOW}</svg>
-<div style="position:absolute;left:80px;right:80px;top:640px;z-index:6">
-<div style="font-weight:700;font-size:74px;line-height:1.05;text-shadow:0 6px 30px rgba(0,0,0,.4)">Este año, los renos<br>salen con <span style="color:#3FD6D2">GPS Fácil.</span></div></div>
-<div style="position:absolute;left:80px;bottom:150px;z-index:9;color:#0F2A33;font-weight:700;font-size:34px;line-height:1.4">¿Lo tuyo también se escapa?<br><span style="color:#14928F">www.gpsfacil.com</span> · 261 533-8863</div>
-{MKC}<div class="pg" style="color:#0F2A33;font-weight:700">2/2</div>'''
+<div style="position:absolute;left:60px;top:1000px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#6FD3F0,#2B7BB9 55%,#1B4F7A);overflow:hidden;box-shadow:0 0 60px rgba(111,211,240,.45)">
+<div style="position:absolute;left:40px;top:50px;width:90px;height:70px;border-radius:50% 40% 60% 45%;background:#5DBB7A"></div>
+<div style="position:absolute;left:120px;top:130px;width:70px;height:60px;border-radius:40% 60% 45% 55%;background:#5DBB7A"></div></div>
+<div style="position:absolute;left:105px;top:1235px;font-weight:700;font-size:24px;color:#9FB3D9">Tierra</div>
+<div style="position:absolute;left:530px;top:250px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle at 40% 38%,#FFF6D8,#E9E2CF 55%,#C9C1AE);box-shadow:0 0 120px 30px rgba(255,240,200,.25)">
+<div style="position:absolute;left:60px;top:90px;width:70px;height:70px;border-radius:50%;background:rgba(150,140,120,.35)"></div>
+<div style="position:absolute;left:200px;top:180px;width:90px;height:90px;border-radius:50%;background:rgba(150,140,120,.3)"></div>
+<div style="position:absolute;left:150px;top:60px;width:40px;height:40px;border-radius:50%;background:rgba(150,140,120,.3)"></div></div>
+<img src="{A}/logos/pin.png" style="position:absolute;left:625px;top:220px;width:150px;z-index:4;filter:drop-shadow(0 0 30px rgba(30,189,186,.9))">
+<div style="position:absolute;left:520px;top:130px;background:#fff;color:#0F2A33;border-radius:22px;padding:14px 26px;font-weight:700;font-size:30px;box-shadow:0 20px 40px rgba(0,0,0,.4);z-index:4">Renos · visto hace instantes</div>
+<div style="position:absolute;left:600px;top:600px;font-size:90px;white-space:nowrap;transform:rotate(-12deg);z-index:4">🦌🦌🦌🛷</div>
+<div style="position:absolute;left:80px;right:80px;top:770px;z-index:6">
+<div style="font-weight:700;font-size:72px;line-height:1.05;text-shadow:0 6px 30px rgba(0,0,0,.5)">Este año, los renos<br>salen con <span style="color:#3FD6D2">GPS Fácil.</span></div>
+<div style="font-weight:500;font-size:32px;color:#C9D6F0;margin-top:18px;margin-left:290px">Hasta la Luna y volver. 🎄</div></div>
+<div style="position:absolute;left:340px;bottom:150px;z-index:9;font-weight:700;font-size:32px;line-height:1.4">¿Lo tuyo también se escapa?<br><span style="color:#3FD6D2">www.gpsfacil.com</span> · 261 533-8863</div>
+<div class="mk" style="left:auto;right:60px;bottom:60px"><img src="{A}/logos/logo_blanco.png" style="height:56px"></div>'''
 
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width':1080,'height':1350})
