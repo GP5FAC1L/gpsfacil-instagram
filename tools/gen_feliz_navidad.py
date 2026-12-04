@@ -33,8 +33,8 @@ H = f'''<svg width="1080" height="1350" style="position:absolute;left:0;top:0">{
 <div style="position:absolute;left:330px;top:960px;font-size:90px">🎁</div>
 <div style="position:absolute;left:640px;top:950px;font-size:100px">🎁</div>
 <div style="position:absolute;left:0;right:0;top:60px;text-align:center;font-weight:700;font-size:96px;line-height:1">¡Feliz <span style="color:#3FD6D2">Navidad!</span></div>
-<div style="position:absolute;left:0;right:0;top:1110px;text-align:center;color:#0F2A33;font-weight:700;font-size:50px">Que todo llegue a destino. 🎄</div>
-<div style="position:absolute;left:0;right:0;bottom:50px;display:flex;justify-content:center"><img src="{A}/logos/logo_color.png" style="height:80px"></div>'''
+
+<div style="position:absolute;left:0;right:0;bottom:90px;display:flex;justify-content:center"><img src="{A}/logos/logo_color.png" style="height:110px"></div>'''
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={'width':1080,'height':1350})
     tmp = f'{OUT}/_s.html'; open(tmp,'w').write(f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{H}</body></html>')
