@@ -19,8 +19,8 @@ BOTTOM = os.environ.get("BOTTOM", "Seguí a @gpsfacil")
 
 def prep(p):
     im = Image.open(p).convert("RGB")
-    d = ImageDraw.Draw(im)
-    d.rectangle([920, 1240, 1060, 1305], fill=im.getpixel((900, 1272)))  # paginado
+    # tapa el paginado copiando el fondo de al lado (respeta grillas/degradés)
+    im.paste(im.crop((920 - 180, 1240, 1060 - 180, 1305)), (920, 1240))
     return im
 
 def frame(plate, z):
