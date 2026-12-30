@@ -1,4 +1,4 @@
-# Tanda 27/12: lunes 28/12 (Día de los Inocentes) caso real lanchas en el Paraná, 3 placas ilustradas
+# Tanda 27/12 (movida al lunes 4/1 sin la referencia a Inocentes): caso real lanchas en el Paraná, 3 placas ilustradas
 import os
 from playwright.sync_api import sync_playwright
 from PIL import Image
@@ -49,9 +49,9 @@ pages = {
 </svg>
 <img src="{A}/logos/pin.png" style="position:absolute;left:575px;top:820px;width:120px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.3));z-index:3">
 <div class="t" style="top:80px;color:#0F2A33">
-<div style="display:inline-block;background:#0F2A33;color:#fff;border-radius:18px;padding:10px 22px;font-weight:700;font-size:30px">28 de diciembre · Día de los Inocentes</div>
+<div style="display:inline-block;background:#0F2A33;color:#fff;border-radius:18px;padding:10px 22px;font-weight:700;font-size:30px">Caso real 📍</div>
 <h1 style="margin:28px 0 16px;font-size:80px">Le pusimos GPS a lanchas en el río Paraná. 🚤</h1>
-<p style="font-size:38px">Y no, no es una inocentada.</p></div>
+<p style="font-size:38px">Sí, también en el agua. 🌊</p></div>
 <div style="position:absolute;left:0;right:0;bottom:0;height:150px;background:linear-gradient(180deg,rgba(15,42,51,0),rgba(15,42,51,.7));z-index:2"></div>
 {LOGO_W}<div class="pg" style="color:#fff">1/3 →</div>''',
   2: f'''<svg width="1080" height="1350" style="position:absolute;inset:0">
